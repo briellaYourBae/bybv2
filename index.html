@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <meta
+      name="description"
+      content="BrieLLa is a frontend developer and Information Systems student building thoughtful, expressive digital experiences."
+    />
+    <meta property="og:title" content="BrieLLa - Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Digital experiences, built with curiosity and intention."
+    />
+    <meta property="og:type" content="website" />
+    <title>BrieLLa® - Digital experiences, built with intention.</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script defer src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.149.0/three.min.js"></script>
+    <script defer src="./script.js"></script>
+    <noscript><style>.boot-screen,.intro-sequence{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <div class="boot-screen" aria-label="Initializing BrieLLa portfolio" role="status">
+      <div class="boot-orbit boot-orbit-one"></div>
+      <div class="boot-orbit boot-orbit-two"></div>
+      <div class="boot-core">B<span>®</span></div>
+      <div class="boot-copy"><span>INITIALIZING</span><strong>BrieLLa<span>InHere</span></strong></div>
+      <div class="boot-meter"><span></span></div>
+      <div class="boot-footer"><span>BUILDING YOUR UNIVERSE</span><span class="boot-percent">00%</span></div>
+    </div>
+    <div class="intro-sequence" aria-hidden="true">
+      <div class="intro-scan"></div>
+      <p class="intro-kicker">A PERSONAL UNIVERSE / VOL. 001</p>
+      <p class="intro-line intro-hello">HELLO WORLD<span>.</span></p>
+      <p class="intro-line intro-silence">silence<span>...</span></p>
+      <p class="intro-line intro-brie">I'M <span>BrieLLa</span></p>
+      <p class="intro-caption"><span class="intro-role is-current">FRONTEND DEVELOPER</span><span class="intro-role">INFORMATION SYSTEMS STUDENT</span><span class="intro-role">CREATOR</span><span class="intro-role">DREAM BUILDER</span></p>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="cosmic-pointer" aria-hidden="true"></div>
+    <canvas class="ambient-canvas" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <span class="brand">B<span>®</span></span>
+      <span class="header-signal"><span></span> DIGITAL UNIVERSE / ONLINE</span>
+      <span class="availability"><span></span> Available for work</span>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Introduction">
+        <div class="hero-universe" aria-hidden="true">
+          <canvas class="cosmos-canvas"></canvas>
+          <div class="space-grid" data-depth="0.1"></div>
+          <div class="starfield" data-depth="0.2"></div>
+          <div class="nebula nebula-one" data-depth="0.3"></div>
+          <div class="nebula nebula-two" data-depth="0.3"></div>
+          <div class="hero-planet hero-planet-one" data-depth="0.25"></div>
+          <div class="hero-planet hero-planet-two" data-depth="0.4"></div>
+          <div class="orbit orbit-one" data-depth="0.5"><i></i></div>
+          <div class="orbit orbit-two" data-depth="0.5"><i></i></div>
+          <div class="crystal crystal-one" data-depth="0.4"></div>
+          <div class="crystal crystal-two" data-depth="0.6"></div>
+          <div class="hero-orb" data-depth="0.7"><span>B</span></div>
+          <div class="dust-cloud" data-depth="0.8"></div>
+          <div class="blur-orb blur-orb-one" data-depth="1.2"></div>
+          <div class="blur-orb blur-orb-two" data-depth="1.2"></div>
+          <div class="foreground-particles" data-depth="1.6"></div>
+          <div class="shooting-star" aria-hidden="true"></div>
+          <div class="aurora-field aurora-field-one" data-depth="0.35"></div>
+          <div class="aurora-field aurora-field-two" data-depth="0.52"></div>
+          <div class="asteroid-field" data-depth="0.62"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="energy-wave energy-wave-one" data-depth="0.72"></div>
+          <div class="energy-wave energy-wave-two" data-depth="0.93"></div>
+          <div class="glass-shard shard-one" data-depth="0.83"></div>
+          <div class="glass-shard shard-two" data-depth="1.03"></div>
+          <div class="hex-cluster hex-cluster-one" data-depth="0.67"></div>
+          <div class="hex-cluster hex-cluster-two" data-depth="1.13"></div>
+          <div class="light-beam light-beam-one" data-depth="1.21"></div>
+          <div class="light-beam light-beam-two" data-depth="0.48"></div>
+          <div class="geometry-fragment geometry-fragment-one" data-depth="0.91"></div>
+          <div class="geometry-fragment geometry-fragment-two" data-depth="1.31"></div>
+          <div class="lens-flare lens-flare-one" data-depth="1.42"></div>
+          <div class="digital-rain" data-depth="1.51"></div>
+          <div class="extreme-foreground extreme-foreground-one" data-depth="1.72"></div>
+          <div class="extreme-foreground extreme-foreground-two" data-depth="1.91"></div>
+          <div class="cosmic-fog" data-depth="1.08"></div>
+          <div class="hero-cross cross-one">✳</div>
+          <div class="hero-cross cross-two">✳</div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> A digital universe by BrieLLa <span class="eyebrow-year">- 2025 / 26</span></p>
+          <h1 class="hero-title" data-depth="0.8"><span class="title-small">Frontend Developer <span class="title-divider">/</span> Student <span class="title-divider">/</span> Human</span><span class="title-name">BRIE<span>LLA</span><sup>®</sup></span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">Frontend developer &amp;<br />Information Systems student.</p>
+            <p class="hero-description">I turn curious ideas into thoughtful digital experiences - with a little code and a lot of care.</p>
+            <div class="hero-actions">
+              <span class="button button-primary"><span>Begin journey</span><span class="button-arrow">↓</span></span>
+              <span class="text-link">Explore as you scroll <span>↓</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-meta"><span>UNIVERSE 001</span><span>Scroll to travel through the layers</span><span>Purwokerto, ID · 7°25' S</span></div>
+        <div class="hero-side-note">DREAM<br />-<br />DESIGN<br />-<br />DEVELOP</div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <div class="section-topline"><span>01 / A little introduction</span><span>Get to know me</span></div>
+        <div class="about-grid">
+          <div class="portrait-wrap reveal">
+            <div class="portrait-halo"></div>
+            <img class="portrait" src="./assets/fotoatmin.jpg" alt="Portrait of BrieLLa" loading="lazy" decoding="async" />
+            <span class="portrait-label">FIG. 01 - BrieLLa</span>
+            <span class="portrait-stamp">MADE OF<br />CURIOSITY <b>✳</b></span>
+            <div class="portrait-coordinate">7°25' S<br />109°14' E</div>
+          </div>
+          <div class="about-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> The person behind the pixels</p>
+            <h2>Curiosity first.<br /><span class="gradient-text">Always.</span></h2>
+            <p class="about-lede">I’m Muhammad Faqih - though most people know me as BrieLLa.</p>
+            <p class="body-copy">A frontend developer and Information Systems student based in Indonesia. I love the space where thoughtful design meets useful technology: shaping how something feels, then bringing it to life in the browser.</p>
+            <p class="body-copy">From first sketches to the last tiny interaction, I’m here to make the internet feel a little more human.</p>
+            <div class="about-facts">
+              <div><span>Currently</span><strong>Learning &amp; building</strong></div>
+              <div><span>Based in</span><strong>Indonesia 🇮🇩</strong></div>
+              <div><span>My mantra</span><strong>“You're the god of your own life.”</strong></div>
+            </div>
+            <span class="text-link link-violet">The story so far <span>↘</span></span>
+          </div>
+        </div>
+        <div class="about-orbit orbit-a" aria-hidden="true"></div>
+      </section>
+
+      <section class="story-cinema" id="story">
+        <div class="cinema-sticky">
+          <div class="cinema-background"><div class="cinema-starfield"></div><div class="cinema-planet"></div><div class="cinema-horizon"></div></div>
+          <div class="cinema-topline"><span>02 / SIX CHAPTERS. STILL WRITING.</span><span class="cinema-counter">01 <i>/ 06</i></span></div>
+          <div class="cinema-grid">
+            <div class="cinema-visual" aria-hidden="true">
+              <div class="cinema-portrait-shell">
+                <img src="./assets/fotoatmin.jpg" alt="" loading="lazy" decoding="async" />
+                <span class="cinema-scanline"></span>
+                <span class="cinema-coordinate">SUBJECT / 001<br />HUMAN, STILL LEARNING</span>
+              </div>
+              <div class="cinema-dust">✳</div><div class="cinema-dust cinema-dust-two">✦</div>
+            </div>
+            <div class="cinema-narrative">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> A life, in progress</p>
+                <div class="cinema-scenes">
+                  <article class="cinema-scene is-active"><span>CHAPTER 01 - THE FORBIDDEN SPARK</span><h2>Before the first line of code,<br /><em>the darkness made a pact.</em></h2><p>A restless mind born in Purwokerto, drawn toward the unknown - unaware that curiosity would become the first step into something far beyond imagination.</p></article>
+                  <article class="cinema-scene"><span>CHAPTER 02 - THE SUMMONING</span><h2>The screen became a mirror.<br /><em>Something stared back.</em></h2><p>HTML and CSS became the symbols of a forbidden language. With every line, another door opened - and the boundary between imagination and reality began to disappear.</p></article>
+                  <article class="cinema-scene"><span>CHAPTER 03 - THE BLACK SANCTUARY</span><h2>Within the machine,<br /><em>my creations awakened.</em></h2><p>Personal projects became dark sanctuaries of thought. Every pixel was placed with intention, every interaction carried meaning, and every unfinished creation waited in silence.</p></article>
+                  <article class="cinema-scene"><span>CHAPTER 04 - THE PACT</span><h2>Every dream came<br />with a <em>price to pay.</em></h2><p>Freelance work brought the ambitions of others into my hands. Real problems, real expectations, and the quiet responsibility of turning someone else's vision into reality.</p></article>
+                  <article class="cinema-scene"><span>CHAPTER 05 - THE HIDDEN RITUAL</span><h2>Behind every system,<br /><em>something unseen.</em></h2><p>Information Systems revealed the hidden order beneath the surface - where people, data, and technology form an intricate ritual that keeps the digital world alive.</p></article>
+                  <article class="cinema-scene"><span>CHAPTER 06 - THE FINAL AWAKENING</span><h2>The final line was written.<br /><em>But the pact remains.</em></h2><p>Future software engineer. Still searching the abyss, still shaping the unknown. The code may end - but the creator is never truly finished.</p></article>
+                </div>
+              <div class="cinema-progress"><span class="cinema-progress-fill"></span></div>
+              <div class="cinema-footer"><span>SCROLL TO MOVE THROUGH TIME</span><span>THE STORY ISN'T FINISHED <b>✳</b></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey section-pad" id="journey">
+        <div class="section-topline"><span>03 / Milestones, not finish lines</span><span>The journey</span></div>
+        <div class="journey-heading reveal"><h2>Learning by<br /><span class="gradient-text">moving forward.</span></h2><p>A few chapters from a story that’s still being written.</p></div>
+        <div class="timeline-wrap">
+          <div class="timeline-track"><span class="timeline-fill"></span></div>
+          <div class="timeline">
+            <article class="timeline-card"><span class="timeline-dot"></span><span class="timeline-index">01</span><p class="timeline-date">THE BEGINNING</p><h3>SMKN 1<br />Purwokerto</h3><p>Where the journey began - building a foundation in technology and learning to think beyond the obvious.</p><span class="timeline-icon">↗</span></article>
+            <article class="timeline-card"><span class="timeline-dot"></span><span class="timeline-index">02</span><p class="timeline-date">FIRST CURIOSITY</p><h3>Learning<br />the web</h3><p>Discovering HTML, CSS, and the joy of turning a blank screen into something you can explore.</p><span class="timeline-icon">⌘</span></article>
+            <article class="timeline-card"><span class="timeline-dot"></span><span class="timeline-index">03</span><p class="timeline-date">MADE BY DOING</p><h3>Personal<br />projects</h3><p>Putting new skills to work on ideas of my own, one experiment, iteration, and tiny detail at a time.</p><span class="timeline-icon">✳</span></article>
+            <article class="timeline-card"><span class="timeline-dot"></span><span class="timeline-index">04</span><p class="timeline-date">WORKING TOGETHER</p><h3>Freelance<br />developer</h3><p>Taking on client work, listening closely, and making useful, polished experiences for real people.</p><span class="timeline-icon">↗</span></article>
+            <article class="timeline-card"><span class="timeline-dot"></span><span class="timeline-index">05</span><p class="timeline-date">RIGHT NOW</p><h3>Information<br />Systems</h3><p>Studying the systems behind the screen and how technology can bring people and ideas together.</p><span class="timeline-icon">◎</span></article>
+            <article class="timeline-card timeline-future"><span class="timeline-dot"></span><span class="timeline-index">06</span><p class="timeline-date">WHAT'S NEXT</p><h3>Software<br />engineer</h3><p>Keep asking questions. Keep getting better. Build things that make someone’s day a little easier.</p><span class="timeline-icon">✦</span></article>
+          </div>
+        </div>
+        <div class="timeline-hint"><span>YOUR JOURNEY THROUGH TIME</span><span>SCROLL ↓</span></div>
+      </section>
+
+      <section class="skills section-pad" id="skills">
+        <div class="section-topline"><span>04 / Tools of the trade</span><span>My current toolkit</span></div>
+        <div class="skills-layout">
+          <div class="skills-copy reveal"><p class="eyebrow"><span class="eyebrow-dot"></span> A toolkit, not a rulebook</p><h2>Good tools.<br /><span class="gradient-text">Better ideas.</span></h2><p class="body-copy">The right tool depends on the story you’re trying to tell. Here are a few of the ones I reach for most.</p><div class="skills-note"><span class="note-icon">↗</span><span>Always learning something new.<br /><b>Currently exploring: Next.js &amp; motion.</b></span></div></div>
+          <div class="skills-orbit" aria-label="Technologies: HTML, CSS, JavaScript, TypeScript, React, Tailwind, PHP, Laravel, MySQL, Git, and Node.js">
+            <div class="orbit-ring orbit-ring-outer"></div><div class="orbit-ring orbit-ring-inner"></div>
+            <div class="skills-center"><span class="center-star">✳</span><strong>BrieLLa</strong><small>BUILD / CREATE / REPEAT</small></div>
+            <span class="skill-chip chip-html" data-orbit="inner" data-angle="0">HTML</span><span class="skill-chip chip-css" data-orbit="inner" data-angle="120">CSS</span><span class="skill-chip chip-js" data-orbit="inner" data-angle="240">JavaScript</span>
+            <span class="skill-chip chip-ts" data-orbit="middle" data-angle="0">TypeScript</span><span class="skill-chip chip-php" data-orbit="middle" data-angle="120">PHP</span><span class="skill-chip chip-mysql" data-orbit="middle" data-angle="240">MySQL</span>
+            <span class="skill-chip chip-git" data-orbit="outer" data-angle="0">Git</span><span class="skill-chip chip-laravel" data-orbit="outer" data-angle="90">Laravel</span><span class="skill-chip chip-react" data-orbit="outer" data-angle="180">React</span><span class="skill-chip chip-tailwind" data-orbit="outer" data-angle="270">Tailwind</span><span class="skill-chip chip-node" data-orbit="outer" data-angle="315">Node.js</span>
+            <div class="orbit-spark spark-one">✦</div><div class="orbit-spark spark-two">✳</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-pad" id="work">
+        <div class="section-topline"><span>05 / PROJECT UNIVERSE</span><span>SCROLL TO ENTER EACH WORLD ↓</span></div>
+        <div class="work-heading journey-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dot"></span> Seven worlds. One curious mind.</p><h2>PROJECT<br /><span class="gradient-text">UNIVERSE.</span></h2></div><p>Keep scrolling to move through a few of the things I’ve built along the way.</p></div>
+        <div class="timeline-wrap project-timeline-wrap">
+          <div class="timeline-track"><span class="timeline-fill"></span></div>
+          <div class="timeline project-timeline">
+          <article class="project-card project-large reveal" data-tilt>
+            <div class="project-art art-portfolio"><div class="mock-browser"><div class="mock-top"><i></i><i></i><i></i><span>bybparallax.dev</span></div><div class="mock-portfolio"><small>INDEPENDENT DEVELOPER</small><b>Ideas become<br /><em>experiences.</em></b><span>SELECTED WORK　ABOUT　CONTACT</span><div class="mock-planet"></div></div></div><span class="art-caption">A DIGITAL HOME, BUILT WITH INTENTION.</span></div>
+            <div class="project-info"><div><p class="project-type">01 - PERSONAL BRAND</p><h3>BYB Portfolio</h3><p class="project-desc">A personal portfolio with a sense of place, made to feel like more than a list of links.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 001</span></div></div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+            <div class="project-art art-civic"><div class="civic-window"><div class="civic-side"><b>◈</b><i></i><i></i><i></i><i></i></div><div class="civic-main"><small>POPULATION OVERVIEW</small><b>Good morning, Admin</b><div class="civic-stats"><span>Residents<strong>24,680</strong></span><span>Services<strong>1,204</strong></span><span>Requests<strong>86</strong></span></div><div class="civic-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="art-caption">PUBLIC SERVICES, MADE CLEARER.</span></div>
+            <div class="project-info"><div><p class="project-type">02 - GOVERNMENT / DASHBOARD</p><h3>Dukcapil Dashboard</h3><p class="project-desc">An administration dashboard for population services and helpful, accessible online public services.</p><div class="tech-list"><span>Laravel</span><span>PHP</span><span>MySQL</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 002</span></div></div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+            <div class="project-art art-library"><div class="library-book book-one"></div><div class="library-book book-two"></div><div class="library-book book-three"></div><div class="library-glass"><span>THE LIBRARY</span><strong>Stories<br />are waiting.</strong><i>Browse the collection　↗</i></div><span class="art-caption">A LITTLE MORE ROOM FOR STORIES.</span></div>
+            <div class="project-info"><div><p class="project-type">03 - EDUCATION / WEB APP</p><h3>Certification Library</h3><p class="project-desc">A library management website made for a competency certification project - and for curious readers.</p><div class="tech-list"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 003</span></div></div>
+          </article>
+          <article class="project-card project-large reveal" data-tilt>
+            <div class="project-art art-startup"><div class="startup-copy"><span>BrieLLaDEV ACADEMY</span><strong>Learn by<br /><i>making.</i></strong><p>REAL PROJECTS. REAL PROGRESS.</p><div class="startup-badge">B<br /><small>LEARN / MAKE</small></div></div><div class="startup-cards"><div>01 <b>Find your path</b><span>Explore the basics</span></div><div>02 <b>Build something</b><span>Learn by doing</span></div><div>03 <b>Grow together</b><span>Make it matter</span></div></div><span class="art-caption">A DIFFERENT KIND OF CLASSROOM.</span></div>
+            <div class="project-info"><div><p class="project-type">04 - STARTUP / LEARNING</p><h3>BrieLLaDev</h3><p class="project-desc">A project-based learning platform with a little mentorship and a lot of learning by doing.</p><div class="tech-list"><span>React</span><span>Tailwind</span><span>Node.js</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 004</span></div></div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+            <div class="project-art art-green"><div class="green-copy"><small>MAKE ROOM TO GROW.</small><strong>Find your<br />little <i>green.</i></strong><span>GARDENS, MADE WITH CARE ↗</span></div><div class="plant plant-one"><i></i><i></i><i></i><b></b></div><div class="plant plant-two"><i></i><i></i><i></i><b></b></div><span class="art-caption">A SOFTER PLACE TO LAND.</span></div>
+            <div class="project-info"><div><p class="project-type">05 - LIFESTYLE / SERVICES</p><h3>Green View</h3><p class="project-desc">A warm, welcoming home for gardening and landscaping services - designed to help good things grow.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 005</span></div></div>
+          </article>
+          <article class="project-card reveal" data-tilt>
+            <div class="project-art art-freelance"><div class="freelance-copy"><span>BrieLLa / DIGITAL STUDIO</span><strong>Small ideas.<br /><i>Big feeling.</i></strong><div><span>WEB DESIGN</span><span>DEVELOPMENT</span><span>CREATIVE PARTNERSHIP</span></div><b>Let's make it real. ↗</b></div><div class="freelance-shape"></div><span class="art-caption">YOUR NEXT CHAPTER STARTS HERE.</span></div>
+            <div class="project-info"><div><p class="project-type">06 - CREATIVE / FREELANCE</p><h3>Freelance Landing Page</h3><p class="project-desc">A confident, considered first hello for a digital service - with a personal touch at every turn.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>GSAP</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 006</span></div></div>
+          </article>
+          <article class="project-card project-full reveal" data-tilt>
+            <div class="project-art art-heritage"><div class="heritage-sun"></div><div class="heritage-mountain mountain-back"></div><div class="heritage-mountain mountain-front"></div><div class="heritage-copy"><span>KEEP THE STORY ALIVE</span><strong>Some places<br />stay with <i>us.</i></strong><small>EXPLORE THE LIVING ARCHIVE　↗</small></div><span class="art-caption">A MAP OF MEMORY, MEANING &amp; HOME.</span></div>
+            <div class="project-info"><div><p class="project-type">07 - CULTURE / STORYTELLING</p><h3>Legacy Trace</h3><p class="project-desc">A cultural heritage platform for exploring, sharing, and preserving the places and stories that shape us.</p><div class="tech-list"><span>React</span><span>Mapping</span><span>Storytelling</span></div></div><div class="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><span class="project-demo">LIVE WORLD / 007</span></div></div>
+          </article>
+          </div>
+        </div>
+        <div class="timeline-hint"><span>PROJECTS, MADE ALONG THE WAY</span><span>SCROLL ↓</span></div>
+      </section>
+
+      <section class="certificate-archive" id="archive">
+        <div class="certificate-vault-backdrop" aria-hidden="true"><div class="vault-planet"></div><div class="vault-grid"></div><div class="vault-light"></div></div>
+        <div class="section-topline"><span>06 / KNOWLEDGE COLLECTED IN THE FIELD</span><span>08 SIGNALS · ONE ARCHIVE</span></div>
+        <div class="vault-heading journey-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-dot"></span> Evidence of the becoming</p><h2>LEARNING<br /><span class="gradient-text">MILESTONES.</span></h2></div>
+          <div class="vault-summary"><p>Eight milestones collected along the way. Still learning, still moving forward.</p><span class="vault-counter">SCROLL <b>↓</b> / 08 CERTIFICATES</span></div>
+        </div>
+        <div class="timeline-wrap certificate-timeline-wrap" aria-label="Certificates and learning milestones">
+          <div class="timeline-track"><span class="timeline-fill"></span></div>
+          <div class="timeline certificate-sequence"></div>
+        </div>
+        <div class="timeline-hint"><span>LEARNING NEVER RENDERS COMPLETE</span><span>SCROLL ↓</span></div>
+      </section>
+
+      <section class="numbers section-pad">
+        <div class="numbers-backdrop" aria-hidden="true"><span>✳</span><span>✳</span><span>✳</span></div>
+        <div class="section-topline"><span>06 / A few little milestones</span><span>And counting...</span></div>
+        <div class="numbers-heading reveal"><p class="eyebrow"><span class="eyebrow-dot"></span> The numbers, very roughly</p><h2>Progress looks<br /><span class="gradient-text">good on you.</span></h2></div>
+        <div class="stats-grid">
+          <div class="stat-item reveal"><strong><span class="counter" data-count="20">0</span><i>+</i></strong><span>Projects brought to life</span><small>Each with a story behind it.</small></div>
+          <div class="stat-item reveal"><strong><span class="counter" data-count="100">0</span><i>+</i></strong><span>GitHub contributions</span><small>A lot of little commits.</small></div>
+          <div class="stat-item reveal"><strong><span class="counter" data-count="5">0</span><i>+</i></strong><span>Production websites</span><small>Out there in the wild.</small></div>
+          <div class="stat-item reveal"><strong><span class="counter" data-count="3">0</span><i>+</i></strong><span>Years of learning by doing</span><small>Still happily counting.</small></div>
+        </div>
+        <p class="numbers-footnote">* Numbers are approximate and reflect recent work. The curiosity is ongoing.</p>
+      </section>
+
+      <section class="photo-universe" id="portrait">
+        <div class="section-topline"><span>07 / The human in the machine</span><span>Behind the pixels</span></div>
+        <div class="photo-universe-grid">
+          <div class="photo-universe-copy reveal"><p class="eyebrow"><span class="eyebrow-dot"></span> A real person. A very real photo.</p><h2>The universe<br />is better with<br /><span class="gradient-text">you in it.</span></h2><p class="body-copy">Behind the layers, the late nights, and the little details: one curious human, showing up and making things that matter.</p><div class="photo-orbit-label"><span>7°25' S</span><span>INDONESIA · PLANET EARTH</span></div></div>
+          <div class="photo-universe-stage reveal" data-photo-tilt>
+            <div class="photo-light-cone" data-photo-depth="0.16"></div><div class="photo-orbit photo-orbit-one" data-photo-depth="0.34"></div><div class="photo-orbit photo-orbit-two" data-photo-depth="0.49"></div>
+            <div class="photo-energy-wave photo-energy-wave-one" data-photo-depth="0.3"></div>
+            <div class="photo-energy-wave photo-energy-wave-two" data-photo-depth="0.57"></div>
+            <div class="photo-grid" data-photo-depth="0.43"></div>
+            <div class="photo-hex-cluster" data-photo-depth="0.72"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="photo-glass-shard photo-glass-shard-one" data-photo-depth="0.9"></div>
+            <div class="photo-glass-shard photo-glass-shard-two" data-photo-depth="1.18"></div>
+            <div class="photo-beam photo-beam-one" data-photo-depth="0.52"></div>
+            <div class="photo-beam photo-beam-two" data-photo-depth="1.36"></div>
+            <div class="photo-satellite" data-photo-depth="0.68">SUBJECT / BrieLLa<br /><span>LIVE SIGNAL · STRONG</span></div>
+            <figure class="photo-hologram" data-photo-depth="1"><div class="photo-image-depth" data-photo-depth="1.16"><img src="./assets/fotoatmin.jpg" alt="BrieLLa, Information Systems student and frontend developer" loading="lazy" decoding="async" /></div><div class="photo-glass" data-photo-depth="1.31"></div><span class="photo-scan" data-photo-depth="1.42"></span><div class="photo-reflection" data-photo-depth="1.53"></div><figcaption>HUMAN FREQUENCY / 001</figcaption></figure>
+            <div class="photo-aura" data-photo-depth="0.22"></div><div class="photo-shadow-depth" data-photo-depth="0.36"></div>
+            <div class="photo-particle photo-particle-one" data-photo-depth="0.77"></div><div class="photo-particle photo-particle-two" data-photo-depth="1.05"></div><div class="photo-particle photo-particle-three" data-photo-depth="1.27"></div>
+            <div class="photo-particle photo-particle-four" data-photo-depth="1.64"></div><div class="photo-particle photo-particle-five" data-photo-depth="1.82"></div>
+            <div class="photo-light-streak photo-light-streak-one" data-photo-depth="1.48"></div><div class="photo-light-streak photo-light-streak-two" data-photo-depth="0.88"></div>
+            <div class="photo-foreground-glow" data-photo-depth="1.95"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="kind-words section-pad">
+        <div class="section-topline"><span>07 / Better together</span><span>A little appreciation</span></div>
+        <div class="words-layout"><div class="words-heading reveal"><p class="eyebrow"><span class="eyebrow-dot"></span> Better together</p><h2>Good work is<br /><span class="gradient-text">a team sport.</span></h2><p class="body-copy">The best part of making things? The people you get to make them with.</p></div>
+          <div class="quote-carousel reveal" aria-label="Notes on collaboration">
+              <div class="quote-track">
+                <article class="quote-card is-active" aria-hidden="false"><span class="quote-mark">“</span><blockquote>Bow to no god, kneel to no fate. The throne was never theirs — it was always yours.</blockquote><div class="quote-attribution"><div class="quote-avatar">B</div><div><strong>BrieLLa</strong><span>The sovereign within</span></div></div><div class="quote-card-index">CLAIM YOUR OWN THRONE <span>✦</span></div></article>
+                <article class="quote-card" aria-hidden="true"><span class="quote-mark">“</span><blockquote>Become the god of your own existence. Let no shadow command what your will has created.</blockquote><div class="quote-attribution"><div class="quote-avatar">B</div><div><strong>BrieLLa</strong><span>A creed of self-rule</span></div></div><div class="quote-card-index">WORSHIP YOUR OWN WILL <span>✦</span></div></article>
+                <article class="quote-card" aria-hidden="true"><span class="quote-mark">“</span><blockquote>In the cathedral of your soul, you are both the altar and the deity. Your fate is yours to summon.</blockquote><div class="quote-attribution"><div class="quote-avatar">B</div><div><strong>BrieLLa</strong><span>The final doctrine</span></div></div><div class="quote-card-index">RULE THE ABYSS WITHIN <span>✦</span></div></article>
+              </div>
+            <div class="quote-controls" aria-hidden="true"><span class="quote-dot is-active"></span><span class="quote-dot"></span><span class="quote-dot"></span><span class="quote-auto-label">SCROLL TO SHIFT THE FOCUS</span></div>
+          </div>
+        </div>
+        <div class="words-note">A small placeholder for a future kind word - yours, perhaps?</div>
+      </section>
+
+      <section class="resume-section section-pad" id="resume">
+        <div class="section-topline"><span>08 / Curriculum vitae</span><span>Experience, skills &amp; education</span></div>
+        <div class="resume-layout reveal">
+          <div class="resume-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> The complete story</p>
+            <h2>More about<br /><span class="gradient-text">my journey.</span></h2>
+            <p class="body-copy">Lihat ringkasan pengalaman, pendidikan, keahlian, dan pencapaian saya dalam CV lengkap.</p>
+          </div>
+          <a class="resume-card" href="https://flowcv.com/resume/2nh7221ifm97" target="_blank" rel="noreferrer" aria-label="Lihat CV BrieLLa di FlowCV">
+            <span class="resume-card-kicker">BRIELLA / CURRICULUM VITAE</span>
+            <div class="resume-card-mark" aria-hidden="true">
+              <span>CV</span>
+              <i>↗</i>
+            </div>
+            <div class="resume-card-footer">
+              <span>Muhammad Faqih</span>
+              <strong>Lihat CV <span>↗</span></strong>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-waves" aria-hidden="true"><div class="wave wave-one"></div><div class="wave wave-two"></div><div class="wave wave-three"></div><div class="contact-star star-a">✳</div><div class="contact-star star-b">✦</div></div>
+        <div class="contact-content reveal"><p class="eyebrow"><span class="eyebrow-dot"></span> 09 / Your turn</p><h2>Let's build<br />something <span class="gradient-text">amazing.</span></h2><p>I’m open to freelance projects, collaborations, and exciting new opportunities. Got something good in mind?</p><div class="contact-socials"><a href="https://github.com/BrieLLaYourBae" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/muhammad-faqih-163b6231a" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://www.instagram.com/voidBrieLLa" target="_blank" rel="noreferrer">Instagram <span>↗</span></a><a href="https://www.tiktok.com/@BrieLLaa.yb" target="_blank" rel="noreferrer">TikTok <span>↗</span></a></div></div>
+        <div class="contact-note">GOOD THINGS START WITH A HELLO.</div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span class="footer-brand">BrieLLa<span>®</span></span>
+      <p>Frontend developer &amp;<br />Information Systems student.</p>
+      <nav class="footer-socials" aria-label="Social links"><a href="https://github.com/BrieLLaYourBae" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/muhammad-faqih-163b6231a" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/voidBrieLLa" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@BrieLLaa.yb" target="_blank" rel="noreferrer">TikTok ↗</a></nav>
+      <span class="footer-location">MADE WITH CURIOSITY<br />IN PURWOKERTO, INDONESIA</span>
+      <span class="footer-copy">© <span id="year"></span> BrieLLa. ALL GOOD THINGS RESERVED.</span>
+    </footer>
+    <button class="back-top-float" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1"><span aria-hidden="true">↑</span><small>TOP</small></button>
+  </body>
+</html>
